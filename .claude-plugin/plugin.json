@@ -1,0 +1,6 @@
+{
+  "name": "my-test-plugin",
+  "version": "0.1.0",
+  "description": "Minimal test plugin with one skill and one command",
+  "author": { "name": "arctl-test" }
+}

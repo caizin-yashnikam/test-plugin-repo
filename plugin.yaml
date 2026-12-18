@@ -1,0 +1,12 @@
+apiVersion: ar.dev/v1alpha1
+kind: Plugin
+metadata:
+  name: my-test-plugin
+spec:
+  title: my-test-plugin
+  description: Minimal test plugin with one skill and one command
+  source:
+    type: git
+    git:
+      repository:
+        url: https://github.com/caizin-yashnikam/test-plugin-repo.git
